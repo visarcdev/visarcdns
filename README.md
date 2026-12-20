@@ -29,6 +29,8 @@ Windows için Türkçe, terminalden yönetilen, kendi motoru olan erişim engeli
 
 Kurulumdan sonra hizmet bilgisayarla birlikte başlar, aracı açık tutman gerekmez. Windows 10 (1803 ve sonrası) veya Windows 11 gerekir.
 
+Menülerin tamamı, sorun çözme ve sık sorulanlar için: **[Kullanım kılavuzu](KULLANIM.md)**
+
 ## Özellikler
 
 - 37 sitelik katalogdan istediklerini seçersin, kendi siteni de eklersin.
