@@ -1,9 +1,9 @@
 # visarcdns kullanım kılavuzu
 
-Bu kılavuz 1.0.0 sürümüne göre yazıldı. Yalnızca kurmak istiyorsan [İlk kurulum](#ilk-kurulum) bölümü yeterli. Bir şey ters gittiyse [Sorun çözme](#sorun-çözme) bölümüne geç.
+Bu kılavuz 1.0.0 sürümüne göre yazıldı. Yalnızca kurmak istiyorsan [Kurulum](#kurulum) bölümü yeterli. Bir şey ters gittiyse [Sorun çözme](#sorun-çözme) bölümüne geç.
 
 - [Başlamadan önce](#başlamadan-önce)
-- [İlk kurulum](#ilk-kurulum)
+- [Kurulum](#kurulum)
 - [Ana ekran](#ana-ekran)
 - [Siteleri seçme](#siteleri-seçme)
 - [Siteleri sınama ve ping ölçme](#siteleri-sınama-ve-ping-ölçme)
@@ -29,7 +29,7 @@ Kurmadan önce şunları yap:
 
 visarcdns VPN değildir: IP adresini gizlemez, trafiğini şifrelemez. Yalnızca site adına bakarak yapılan engelleri aşar.
 
-## İlk kurulum
+## Kurulum
 
 1. [Son sürüm sayfasını](https://github.com/visarcdev/visarcdns/releases/latest) aç, en alttaki **Source code (zip)** dosyasını indir.
 2. ZIP dosyasına sağ tıklayıp **Tümünü ayıkla** ile bir klasöre çıkar. ZIP'in içinden çalıştırma; araç yanındaki `src` klasörüne ihtiyaç duyar.
